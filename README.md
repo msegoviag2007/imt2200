@@ -27,7 +27,7 @@ admisión 2023-2026, datos abiertos del MINEDUC).
 ### Estructura
 
 ```
-proyecto-nem-paes/
+imt2200/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
